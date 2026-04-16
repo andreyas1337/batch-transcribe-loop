@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# audio input files
+audio/
+
+# transcription output
+results.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# jupyter
+.ipynb_checkpoints/
